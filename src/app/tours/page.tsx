@@ -21,7 +21,7 @@ export default function ToursPage() {
       <main>
         <section className="relative flex min-h-[420px] items-center overflow-hidden bg-[#102521] text-white sm:min-h-[500px]">
           <div className="absolute inset-0">
-            <Image src={tours[0].image} alt={tours[0].title} fill className="object-cover opacity-70" priority />
+            <Image src={tours[0].image} alt={tours[0].imageAlt} fill className="object-cover opacity-70" priority />
             <div className="absolute inset-0 bg-gradient-to-r from-[#0b1d1b]/90 via-[#0b1d1b]/65 to-[#0b1d1b]/35" />
           </div>
           <Container className="relative w-full py-24 text-center">

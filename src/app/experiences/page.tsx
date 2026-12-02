@@ -22,7 +22,7 @@ export default function ExperiencesPage() {
           title="Crafted experiences for every kind of traveler"
           description="Explore safaris, beaches, culture and adventure across Kenya, Tanzania, Rwanda and Uganda."
           image={experiences[0].image}
-          imageAlt={experiences[0].title}
+          imageAlt={experiences[0].imageAlt}
         />
 
         <section className="py-20">
@@ -30,7 +30,7 @@ export default function ExperiencesPage() {
             {experiences.map((experience) => (
               <article key={experience.id} className="overflow-hidden rounded-[1.8rem] border border-[#ece3d3] bg-white shadow-[0_14px_30px_rgba(16,28,25,0.06)]">
                 <div className="relative h-80">
-                  <Image src={experience.image} alt={experience.title} fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
+                  <Image src={experience.image} alt={experience.imageAlt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
                 </div>
                 <div className="p-6">
                   <span className="rounded-full bg-[#edf3ef] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#1b4d43]">{experience.category}</span>

@@ -185,7 +185,7 @@ export default function Home() {
             <div className="relative h-[520px] overflow-hidden rounded-[2.2rem]">
               <Image
                 src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
-                alt="Traveler by the sea"
+                alt="Sandy shoreline beside the Indian Ocean"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

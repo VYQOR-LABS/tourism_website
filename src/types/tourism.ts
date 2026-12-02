@@ -43,6 +43,7 @@ export interface Experience {
   slug: string;
   description: string;
   image: string;
+  imageAlt: string;
   category: string;
   blurb: string;
   countries: string[];

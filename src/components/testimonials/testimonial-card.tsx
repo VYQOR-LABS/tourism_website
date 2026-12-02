@@ -21,7 +21,7 @@ export default function TestimonialCard({ testimonial }: { testimonial: Testimon
       </div>
       <div className="mt-5 flex items-center gap-4 px-4">
         <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full">
-          <Image src={testimonial.avatar} alt="" fill className="object-cover" sizes="56px" />
+          <Image src={testimonial.avatar} alt={`Avatar accompanying ${testimonial.name}'s review`} fill className="object-cover" sizes="56px" />
         </div>
         <div className="min-w-0 text-sm uppercase text-[#34423d]">
           <h4 className="truncate font-medium">{testimonial.name}</h4>

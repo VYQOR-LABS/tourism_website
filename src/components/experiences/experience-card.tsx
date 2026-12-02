@@ -7,7 +7,7 @@ export default function ExperienceCard({ experience }: { experience: Experience 
   return (
     <article className="group relative overflow-hidden rounded-[1.9rem] border border-[#efe7dc] bg-white">
       <div className="relative h-[430px]">
-        <Image src={experience.image} alt={experience.title} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(max-width: 768px) 100vw, 33vw" />
+        <Image src={experience.image} alt={experience.imageAlt} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(max-width: 768px) 100vw, 33vw" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0d1714]/80 via-[#0d1714]/20 to-transparent" />
       </div>
 

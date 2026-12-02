@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Container from "@/components/ui/container";
 import Button from "@/components/ui/button";
@@ -80,9 +81,11 @@ export default function Footer() {
         <div className="grid gap-10 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr]">
           <div>
             <div className="flex items-center gap-3">
-              <img
+              <Image
                 src="/safariman_logo.png"
                 alt="Safariman logo"
+                width={120}
+                height={120}
                 className="h-30 w-30 rounded-full object-cover ring-2 ring-[#f5d896]/70"
               />
               <div>

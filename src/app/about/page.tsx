@@ -4,7 +4,6 @@ import Container from "@/components/ui/container";
 import SectionHeading from "@/components/ui/section-heading";
 import Navbar from "@/components/navigation/navbar";
 import Footer from "@/components/footer";
-import Button from "@/components/ui/button";
 import { getPageMetadata } from "@/lib/seo";
 
 export const metadata = getPageMetadata({

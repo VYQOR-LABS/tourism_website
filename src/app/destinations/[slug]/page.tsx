@@ -26,11 +26,14 @@ export function generateMetadata({ params }: { params: Promise<{ slug: string }>
           path: `/destinations/${destination.slug}`,
           image: destination.image,
         })
-      : getPageMetadata({
-          title: "East Africa Destination",
-          description: "Explore destinations across Kenya, Tanzania, Rwanda and Uganda.",
-          path: "/destinations",
-        });
+      : {
+          ...getPageMetadata({
+            title: "East Africa Destination",
+            description: "Explore destinations across Kenya, Tanzania, Rwanda and Uganda.",
+            path: "/destinations",
+          }),
+          robots: { index: false, follow: false },
+        };
   });
 }
 
@@ -54,7 +57,7 @@ export default async function DestinationDetailPage({ params }: { params: Promis
             "@type": "TouristDestination",
             name: destination.name,
             description: destination.description,
-            image: destination.image,
+            image: new URL(destination.image, SITE_URL).toString(),
             containedInPlace: { "@type": "Country", name: destination.country },
             url: `${SITE_URL}/destinations/${destination.slug}`,
           }}

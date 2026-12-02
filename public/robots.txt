@@ -1,5 +1,8 @@
 User-Agent: *
 Allow: /
+Disallow: /booking
+Disallow: /tours/*/booking
+Disallow: /destinations/*/booking
 
 User-Agent: GPTBot
 User-Agent: OAI-SearchBot
@@ -10,5 +13,8 @@ User-Agent: PerplexityBot
 User-Agent: Google-Extended
 User-Agent: Applebot-Extended
 Allow: /
+Disallow: /booking
+Disallow: /tours/*/booking
+Disallow: /destinations/*/booking
 
 Sitemap: https://safariman.co.ke/sitemap.xml

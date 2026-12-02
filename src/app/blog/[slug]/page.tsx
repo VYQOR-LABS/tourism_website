@@ -23,12 +23,17 @@ export function generateMetadata({ params }: { params: Promise<{ slug: string }>
           path: `/blog/${post.slug}`,
           image: post.image,
           type: "article",
+          publishedTime: new Date(`${post.date} UTC`).toISOString(),
+          authors: [post.author],
         })
-      : getPageMetadata({
-          title: "Travel Guide",
-          description: "Read practical travel guides for East Africa.",
-          path: "/blog",
-        });
+      : {
+          ...getPageMetadata({
+            title: "Travel Guide",
+            description: "Read practical travel guides for East Africa.",
+            path: "/blog",
+          }),
+          robots: { index: false, follow: false },
+        };
   });
 }
 
@@ -51,10 +56,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               "@type": "Article",
               headline: post.title,
               description: post.excerpt,
-              image: post.image,
-              datePublished: new Date(post.date).toISOString(),
+              image: new URL(post.image, SITE_URL).toString(),
+              datePublished: new Date(`${post.date} UTC`).toISOString(),
               author: { "@type": "Person", name: post.author },
-              publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+              publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
               mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
               inLanguage: "en",
             }}

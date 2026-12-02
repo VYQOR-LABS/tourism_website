@@ -25,11 +25,14 @@ export function generateMetadata({ params }: { params: Promise<{ slug: string }>
           path: `/tours/${tour.slug}`,
           image: tour.image,
         })
-      : getPageMetadata({
-          title: "East Africa Tour Itinerary",
-          description: "Explore safari and travel itineraries across East Africa.",
-          path: "/tours",
-        });
+      : {
+          ...getPageMetadata({
+            title: "East Africa Tour Itinerary",
+            description: "Explore safari and travel itineraries across East Africa.",
+            path: "/tours",
+          }),
+          robots: { index: false, follow: false },
+        };
   });
 }
 
@@ -52,7 +55,7 @@ export default async function TourDetailPage({ params }: { params: Promise<{ slu
             name: tour.title,
             description: tour.summary,
             touristType: tour.category,
-            image: tour.image,
+            image: new URL(tour.image, SITE_URL).toString(),
             itinerary: {
               "@type": "ItemList",
               itemListElement: tour.itinerary.map((item, index) => ({
@@ -61,7 +64,7 @@ export default async function TourDetailPage({ params }: { params: Promise<{ slu
                 name: item,
               })),
             },
-            provider: { "@type": "TravelAgency", name: SITE_NAME, url: SITE_URL },
+            provider: { "@type": "TravelAgency", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
             url: `${SITE_URL}/tours/${tour.slug}`,
           }}
         />

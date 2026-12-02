@@ -7,11 +7,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const tour = tours.find((item) => item.slug === slug);
 
-  return getPageMetadata({
-    title: tour ? `Request ${tour.title}` : "Plan an East Africa Tour",
-    description: tour?.summary ?? "Request a personalized East Africa tour.",
-    path: `/tours/${slug}/booking`,
-  });
+  return {
+    ...getPageMetadata({
+      title: tour ? `Request ${tour.title}` : "Plan an East Africa Tour",
+      description: tour?.summary ?? "Request a personalized East Africa tour.",
+      path: `/tours/${slug}/booking`,
+    }),
+    robots: tour ? { index: false, follow: true } : { index: false, follow: false },
+  };
 }
 
 export default async function TourBookingPage({ params }: { params: Promise<{ slug: string }> }) {

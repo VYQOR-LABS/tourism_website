@@ -1,10 +1,11 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useState } from "react";
 import { submitBooking } from "@/app/actions";
 import Button from "@/components/ui/button";
 import type { BookingPageSelection } from "@/components/booking/booking-page-content";
 import { initialFormActionState } from "@/types/form-action";
+import { trackAnalyticsEvent } from "@/lib/analytics";
 
 export default function InquiryForm({
   initialPackageSlug,
@@ -25,6 +26,10 @@ export default function InquiryForm({
   const [destination, setDestination] = useState(initialDestination ?? "");
   const [duration, setDuration] = useState(initialDuration ?? "");
   const [destinationSlug, setDestinationSlug] = useState(initialDestinationSlug ?? "");
+
+  useEffect(() => {
+    if (state.status === "success") trackAnalyticsEvent("generate_lead", { form_type: "booking" });
+  }, [state.status]);
 
   return (
     <form action={formAction} className="space-y-5 rounded-[2rem] border border-[#e9dfd1] bg-[#f9f5f0] p-6 shadow-[0_18px_44px_rgba(19,25,21,0.05)] sm:p-8">

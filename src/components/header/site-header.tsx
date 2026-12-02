@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -22,9 +23,11 @@ const navItems = [
 
 function LogoMark({ solid }: { solid: boolean }) {
   return (
-    <img
+    <Image
       src="/safariman_logo.png"
       alt="Safariman logo"
+      width={80}
+      height={80}
       className={[
         "h-20 w-20 rounded-full object-cover ring-2 transition-colors duration-500",
         solid ? "ring-[#b08d57]/80" : "ring-[#f5d896]/70",
@@ -59,10 +62,6 @@ export default function SiteHeader() {
     };
   }, []);
 
-  // Close the menu on navigation
-  useEffect(() => {
-    setIsOpen(false);
-  }, [pathname]);
 
   // Lock page scroll and support Escape while the menu is open
   useEffect(() => {

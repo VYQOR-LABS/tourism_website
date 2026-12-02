@@ -3,11 +3,14 @@ import { flightSafaris } from "@/data/flights";
 import { tours } from "@/data/tours";
 import { getPageMetadata } from "@/lib/seo";
 
-export const metadata = getPageMetadata({
-  title: "Plan an East Africa Safari or Tour",
-  description: "Tell Safariman Expeditions where you want to travel and what you would like to experience, and start planning your itinerary.",
-  path: "/booking",
-});
+export const metadata = {
+  ...getPageMetadata({
+    title: "Plan an East Africa Safari or Tour",
+    description: "Tell Safariman Expeditions where you want to travel and what you would like to experience, and start planning your itinerary.",
+    path: "/booking",
+  }),
+  robots: { index: false, follow: true },
+};
 
 export default async function BookingPage({
   searchParams,

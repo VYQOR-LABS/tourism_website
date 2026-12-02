@@ -66,7 +66,7 @@ export default function Home() {
             <SectionHeading
               eyebrow="Four countries, one region"
               title="Explore East Africa with Safariman"
-              description="Safariman Expeditions offers tours in Kenya, Tanzania, Rwanda and Uganda, from savannah safaris to island escapes and mountain gorilla trekking."
+              description="Safariman Expeditions is a Kenya-based tourism company planning customized safari packages and East African travel experiences across Kenya, Tanzania, Rwanda and Uganda. Choose a destination or submit a trip enquiry for a journey shaped around your dates, interests and pace."
             />
             <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
               {featuredDestinations.slice(0, 3).map((destination) => (

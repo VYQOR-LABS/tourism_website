@@ -24,10 +24,10 @@ export default function Hero() {
             Discover Africa differently
           </div>
           <h1 className="mx-auto max-w-4xl font-serif text-5xl font-bold leading-[1.02] [text-shadow:0_2px_14px_rgba(0,0,0,0.45)] sm:text-6xl lg:text-7xl">
-            Journeys Worth Remembering.
+            Tailor-Made Kenya Safaris &amp; East Africa Tours
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg font-semibold leading-8 text-white [text-shadow:0_1px_8px_rgba(0,0,0,0.75)] sm:text-xl">
-            Discover breathtaking destinations, authentic experiences and unforgettable adventures across Kenya, Tanzania, Rwanda and Uganda.
+            Personalized safari packages and private journeys across Kenya, Tanzania, Rwanda and Uganda, planned with local expertise from arrival to departure.
           </p>
           <div className="mt-5">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#f1d8a6] [text-shadow:0_1px_6px_rgba(0,0,0,0.6)]">Tours in</p>

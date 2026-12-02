@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Dancing_Script, Inter } from "next/font/google";
+import Analytics from "@/components/analytics";
 import JsonLd from "@/components/seo/json-ld";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import "./globals.css";
@@ -22,7 +23,7 @@ const dancingScript = Dancing_Script({
 
 export const metadata: Metadata = {
   title: {
-    default: "East Africa Safaris, Tours & Travel",
+    default: "Kenya Safaris, East Africa Tours & Travel",
     template: `%s | ${SITE_NAME}`,
   },
   description:
@@ -44,14 +45,14 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "East Africa Safaris, Tours & Travel",
+    title: "Kenya Safaris, East Africa Tours & Travel",
     description:
       "Plan tailor-made safaris, beach escapes, cultural journeys and outdoor adventures across Kenya, Tanzania, Rwanda and Uganda.",
     images: [{ url: "/maasai-mara-acacia.jpg", alt: "Safari landscape in East Africa" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "East Africa Safaris, Tours & Travel",
+    title: "Kenya Safaris, East Africa Tours & Travel",
     description:
       "Plan tailor-made safaris, beach escapes, cultural journeys and outdoor adventures across Kenya, Tanzania, Rwanda and Uganda.",
     images: ["/maasai-mara-acacia.jpg"],
@@ -76,7 +77,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         image: `${SITE_URL}/maasai-mara-acacia.jpg`,
         description:
           "East African travel company creating safari, beach, cultural and adventure journeys across Kenya, Tanzania, Rwanda and Uganda.",
-        telephone: "0737 468 278",
+        telephone: "+254737468278",
         email: "info@safariman.co.ke",
         areaServed: ["Kenya", "Tanzania", "Rwanda", "Uganda"].map((name) => ({
           "@type": "Country",
@@ -104,6 +105,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${inter.variable} ${cormorant.variable} ${dancingScript.variable}`}>
       <body>
         <JsonLd data={structuredData} />
+        <Analytics />
         {children}
       </body>
     </html>

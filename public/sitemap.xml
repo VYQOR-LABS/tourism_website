@@ -1,218 +1,309 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://safariman.co.ke/</loc>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/about</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.55</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/accommodation</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/booking</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/experiences</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/faq</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.55</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/flights</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/gallery</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/privacy-policy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/10-places-to-visit-on-the-kenyan-coast</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/best-time-to-visit-kenya-safari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/what-to-pack-for-your-african-safari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/slow-morning-indian-ocean</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/planning-your-first-maasai-mara-safari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/mombasa-and-lamu-swahili-coast</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/tanzania-serengeti-zanzibar</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/uganda-bwindi-queen-elizabeth</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/blog/rwanda-volcanoes-akagera</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/maasai-mara</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/amboseli</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/serengeti</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/zanzibar</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/bwindi</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/queen-elizabeth</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/volcanoes-national-park</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/destinations/akagera</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/3-day-maasai-mara-safari</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/5-day-kenya-wildlife-escape</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/4-day-coastal-getaway</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/7-day-kenya-discovery</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/3-day-amboseli-adventure</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/5-day-mombasa-and-diani-escape</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/5-day-serengeti-safari</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/4-day-zanzibar-island-escape</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/4-day-bwindi-gorilla-trek</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/4-day-queen-elizabeth-safari</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/4-day-rwanda-gorilla-trek</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://safariman.co.ke/tours/3-day-akagera-safari</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://safariman.co.ke</loc>
+<changefreq>daily</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/about</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/accommodation</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/contact</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations</loc>
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/experiences</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/faq</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/flights</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/gallery</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/privacy-policy</loc>
+<changefreq>monthly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/terms</loc>
+<changefreq>monthly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours</loc>
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/10-places-to-visit-on-the-kenyan-coast</loc>
+<image:image>
+<image:loc>https://images.unsplash.com/photo-1507525428034-b723cf961d3e</image:loc>
+</image:image>
+<lastmod>2026-03-12</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/best-time-to-visit-kenya-safari</loc>
+<image:image>
+<image:loc>https://images.unsplash.com/photo-1516026672322-bc52d61a55d5</image:loc>
+</image:image>
+<lastmod>2026-04-04</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/what-to-pack-for-your-african-safari</loc>
+<image:image>
+<image:loc>https://images.unsplash.com/photo-1549366021-9f761d450615</image:loc>
+</image:image>
+<lastmod>2026-05-18</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/slow-morning-indian-ocean</loc>
+<image:image>
+<image:loc>https://images.unsplash.com/photo-1500375592092-40eb2168fd21</image:loc>
+</image:image>
+<lastmod>2026-06-20</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/planning-your-first-maasai-mara-safari</loc>
+<image:image>
+<image:loc>https://images.unsplash.com/photo-1516426122078-c23e76319801</image:loc>
+</image:image>
+<lastmod>2026-07-08</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/mombasa-and-lamu-swahili-coast</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/lamu-old-town-street.jpg</image:loc>
+</image:image>
+<lastmod>2026-08-12</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/tanzania-serengeti-zanzibar</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/serengeti-sunrise.jpg</image:loc>
+</image:image>
+<lastmod>2026-09-02</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/uganda-bwindi-queen-elizabeth</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/bwindi-mountain-gorilla.jpg</image:loc>
+</image:image>
+<lastmod>2026-09-18</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/blog/rwanda-volcanoes-akagera</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/volcanoes-rwanda-gorilla.jpg</image:loc>
+</image:image>
+<lastmod>2026-10-05</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.65</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/maasai-mara</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/maasai-mara-acacia.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/amboseli</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/amboseli-elephants-kilimanjaro.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/serengeti</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/serengeti-sunrise.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/zanzibar</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/zanzibar-stone-town-harbour.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/bwindi</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/bwindi-mountain-gorilla.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/queen-elizabeth</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/queen-elizabeth-kazinga-hippos.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/volcanoes-national-park</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/volcanoes-rwanda-gorilla.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/destinations/akagera</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/akagera-elephant.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/3-day-maasai-mara-safari</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/maasai-mara-acacia.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/5-day-kenya-wildlife-escape</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/amboseli-elephants-kilimanjaro.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/4-day-coastal-getaway</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/diani-beach.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/7-day-kenya-discovery</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/maasai-mara-acacia.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/3-day-amboseli-adventure</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/amboseli-elephants-kilimanjaro.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/5-day-mombasa-and-diani-escape</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/diani-beach.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/5-day-serengeti-safari</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/serengeti-sunrise.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/4-day-zanzibar-island-escape</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/zanzibar-stone-town-harbour.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/4-day-bwindi-gorilla-trek</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/bwindi-mountain-gorilla.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/4-day-queen-elizabeth-safari</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/queen-elizabeth-kazinga-hippos.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/4-day-rwanda-gorilla-trek</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/volcanoes-rwanda-gorilla.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://safariman.co.ke/tours/3-day-akagera-safari</loc>
+<image:image>
+<image:loc>https://safariman.co.ke/akagera-elephant.jpg</image:loc>
+</image:image>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>

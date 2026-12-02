@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, CalendarDays, MapPinned, Sparkles } from "lucide-react";
+import { ArrowRight, MapPinned } from "lucide-react";
 import Container from "@/components/ui/container";
 import SectionHeading from "@/components/ui/section-heading";
 import Navbar from "@/components/navigation/navbar";
@@ -9,8 +9,8 @@ import { destinations } from "@/data/destinations";
 import { getPageMetadata } from "@/lib/seo";
 
 export const metadata = getPageMetadata({
-  title: "East Africa Safari Destinations",
-  description: "Discover safari parks, coastlines and cultural destinations in Kenya, Tanzania, Rwanda and Uganda.",
+  title: "Kenya Safari Destinations & East Africa Travel Places",
+  description: "Explore Maasai Mara, Amboseli and other Kenya safari destinations, plus Tanzania, Rwanda and Uganda journeys.",
   path: "/destinations",
 });
 
@@ -32,7 +32,7 @@ export default function DestinationsPage() {
           </div>
           <Container className="relative w-full py-24 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#dfece8]">Discover your next destination</p>
-            <h1 className="mx-auto mt-6 max-w-3xl font-serif text-5xl leading-none sm:text-6xl">Discover Your Next Destination</h1>
+            <h1 className="mx-auto mt-6 max-w-3xl font-serif text-5xl leading-none sm:text-6xl">Kenya Safari Destinations &amp; East Africa Travel</h1>
             <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm text-white/80">
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/8 px-3 py-2"><MapPinned size={14} /> Kenya</span>
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/8 px-3 py-2"><MapPinned size={14} /> Tanzania</span>
@@ -44,7 +44,7 @@ export default function DestinationsPage() {
 
         <section className="py-20">
           <Container>
-            <SectionHeading title="East Africa, covered across four unforgettable countries" description="At Safariman Expeditions, we bring you closer to the destinations that define the spirit of Africa. Whether you are a wildlife lover, beach seeker, cultural explorer or mountain adventurer, our curated destinations promise journeys filled with depth and discovery." />
+            <SectionHeading title="East Africa, covered across four unforgettable countries" description="Safariman Expeditions helps travellers compare Kenya safari parks and beach destinations alongside Tanzania, Rwanda and Uganda. Start with a destination, then explore a matching itinerary or request a trip built around your travel dates." />
             <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {destinations.map((destination) => (
                 <article key={destination.id} className="overflow-hidden rounded-[1.8rem] border border-[#ebdfd3] bg-white shadow-[0_14px_30px_rgba(16,28,25,0.06)]">

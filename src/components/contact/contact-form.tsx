@@ -1,12 +1,17 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect } from "react";
 import { submitContact } from "@/app/actions";
 import Button from "@/components/ui/button";
 import { initialFormActionState } from "@/types/form-action";
+import { trackAnalyticsEvent } from "@/lib/analytics";
 
 export default function ContactForm() {
   const [state, formAction, isPending] = useActionState(submitContact, initialFormActionState);
+
+  useEffect(() => {
+    if (state.status === "success") trackAnalyticsEvent("generate_lead", { form_type: "contact" });
+  }, [state.status]);
 
   return (
     <form action={formAction} aria-busy={isPending} className="space-y-5 rounded-[2rem] border border-[#e9dfd1] bg-[#fffdf9] p-6 shadow-[0_18px_44px_rgba(19,25,21,0.05)] sm:p-8">

@@ -97,6 +97,14 @@ export interface BlogPost {
   date: string;
   author: string;
   content: string[];
+  sections?: {
+    heading: string;
+    paragraphs: string[];
+  }[];
+  relatedLinks?: {
+    href: string;
+    label: string;
+  }[];
 }
 
 export interface FaqItem {

@@ -247,15 +247,18 @@ Existing SMTP variables for the booking and contact email flows remain untouched
 
 The following items require account or external deployment access:
 
-1. Configure `NEXT_PUBLIC_GA_MEASUREMENT_ID` for the intended GA4 property.
-2. Configure a Google Search Console property for `https://safariman.co.ke`.
-3. Add the HTML or DNS Search Console verification record, if not already present.
-4. Submit `/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
-5. Verify all current live social profile URLs and authoritative external citations.
-6. Test live email delivery with the production SMTP credentials.
-7. Test live booking and contact forms after deployment.
-8. Test representative pages on mobile devices and browsers.
-9. Replace or relaunch remote images with local stable assets where future reliability concerns arise.
+1. Configure a Google Search Console property for `https://safariman.co.ke`.
+2. Add the HTML or DNS Search Console verification record, if not already present.
+3. Submit `/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+4. Verify all current live social profile URLs and authoritative external citations.
+5. Test live email delivery with the production SMTP credentials.
+6. Test live booking and contact forms after deployment.
+7. Test representative pages on mobile devices and browsers.
+8. Replace or relaunch remote images with local stable assets where future reliability concerns arise.
+
+### Travel Guide content update
+
+The existing nine Travel Guide articles were reviewed for topic overlap and alignment with Safariman's listed itineraries. Five customer-planning articles were added for safari budgeting, proposal checks, multi-country routing, Maasai Mara versus Amboseli, and combining safari with the Kenyan coast. Existing article URLs were preserved, all 14 blog slugs are unique, and the five new canonical blog URLs were added to both sitemap implementations. See [CONTENT_OPPORTUNITY_REPORT.md](./CONTENT_OPPORTUNITY_REPORT.md) for the topic audit, intent mapping and content boundaries.
 
 ## 12. Deployment status
 

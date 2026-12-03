@@ -29,6 +29,12 @@ export const blogPosts: BlogPost[] = [
       "For a manageable itinerary, pair Mombasa with Diani or Tiwi, or combine Watamu with Malindi and Arabuko-Sokoke. Travel times depend on road conditions, transfers and ferry schedules, so verify current arrangements and avoid planning back-to-back long drives.",
       "A rewarding coast trip balances planned visits with time to rest. Check current park rules, transport, tides and opening hours before travelling, and choose local services whose practices respect the places and people you have come to see.",
     ],
+    relatedLinks: [
+      { href: "/tours/4-day-coastal-getaway", label: "See the sample Diani coastal getaway" },
+      { href: "/tours/5-day-mombasa-and-diani-escape", label: "Explore a sample Mombasa and Diani itinerary" },
+      { href: "/destinations", label: "Browse Safariman destinations" },
+      { href: "/contact", label: "Discuss a coast itinerary with Safariman" },
+    ],
   },
   {
     id: "best-time-to-visit-kenya-safari",
@@ -53,6 +59,12 @@ export const blogPosts: BlogPost[] = [
       "For a first visit, spending more than one night in a reserve can reduce the rush of packing and relocating. The right length depends on your travel plans, transport and interests. Ask the operator to confirm the accommodation, meals, transfers and activities in writing before treating a package as bookable.",
       "Pack layers for cool starts and warm afternoons, plus sun protection, comfortable shoes, binoculars if you have them, and a camera or phone. Small-aircraft luggage limits and bag requirements vary by operator, so verify the current rules before packing.",
       "The most useful planning question is not just 'When is the best time?' but 'What would make this trip right for us?' Set a realistic pace, allow for changing conditions, and treat wildlife encounters as a privilege rather than a guarantee.",
+    ],
+    relatedLinks: [
+      { href: "/destinations/maasai-mara", label: "Explore Maasai Mara" },
+      { href: "/destinations/amboseli", label: "Explore Amboseli" },
+      { href: "/tours", label: "Compare sample safari itineraries" },
+      { href: "/blog/planning-your-first-maasai-mara-safari", label: "Read the first-time Maasai Mara planning guide" },
     ],
   },
   {
@@ -79,6 +91,11 @@ export const blogPosts: BlogPost[] = [
       "Luggage limits vary, particularly on light aircraft transfers where soft-sided bags are often required. Confirm the exact weight and size rules with your tour operator before you leave, and weigh your bag at home. Laundry may be available at some camps, making it possible to pack fewer clothes for a longer stay.",
       "A simple final check helps avoid overpacking: set aside what you will wear on the first travel day, confirm what your accommodation provides, and remove items that only serve one unlikely scenario. The goal is to feel ready for the day, not to carry your entire wardrobe across the savannah.",
     ],
+    relatedLinks: [
+      { href: "/tours", label: "Review sample safari itineraries" },
+      { href: "/flights", label: "Check sample flying-safari routes and luggage considerations" },
+      { href: "/contact", label: "Ask about arrangements for your planned trip" },
+    ],
   },
   {
     id: "slow-morning-indian-ocean",
@@ -102,6 +119,11 @@ export const blogPosts: BlogPost[] = [
       "Bring only what you need for a few hours outside: water, sun protection, a light cover-up and a small bag for essentials. Comfortable sandals work for many beach walks, but follow local advice around reefs and rocky areas. A reusable bottle and a respectful approach to wildlife help keep the experience easy and considerate.",
       "A slower start can also make room for connection. Ask about a seasonal fruit, learn a greeting, or listen to how the day is planned by the people who live there. Be thoughtful when taking photographs; ask permission when people are the subject, and choose locally owned services when you can.",
       "A slow morning is not time lost from a holiday. It is a chance to meet the coast beyond the checklist, noticing its food, light and everyday rhythms. Leave the afternoon open, and you may find that the most memorable part of the day is the one you did not schedule.",
+    ],
+    relatedLinks: [
+      { href: "/tours/4-day-coastal-getaway", label: "See the sample Diani coastal getaway" },
+      { href: "/tours/5-day-mombasa-and-diani-escape", label: "Explore a sample Mombasa and Diani itinerary" },
+      { href: "/contact", label: "Discuss a relaxed coastal itinerary" },
     ],
   },
   {
@@ -129,6 +151,12 @@ export const blogPosts: BlogPost[] = [
       "Before finalizing plans, get the dates, itinerary, named accommodation, transport, meal plan, optional activities and cancellation terms in writing. Availability can change, so treat sample itineraries as a starting point until the operator confirms each arrangement.",
       "The best first Mara safari leaves room for curiosity. Watch the plains between sightings, listen to your guide's explanations, and let the day unfold without expecting nature to follow a schedule.",
     ],
+    relatedLinks: [
+      { href: "/destinations/maasai-mara", label: "Explore Maasai Mara destination information" },
+      { href: "/tours/3-day-maasai-mara-safari", label: "Review the sample Maasai Mara safari" },
+      { href: "/blog/what-to-check-before-confirming-a-kenya-safari", label: "Use the Kenya safari confirmation checklist" },
+      { href: "/contact", label: "Discuss your travel dates and trip plans" },
+    ],
   },
   {
     id: "mombasa-and-lamu-heritage",
@@ -154,6 +182,12 @@ export const blogPosts: BlogPost[] = [
       "Plan practical details ahead of time. Confirm museum hours, transport, accommodation and any local travel guidance before departure. If you are combining Mombasa and Lamu with a beach stay or safari, leave realistic time between destinations; schedules and transfer times can change.",
       "Heritage travel works best when it is reciprocal. Learn a little about the places you are visiting, follow local guidance, and choose experiences that are organised with community participation. The aim is not simply to collect photographs, but to leave with a more thoughtful understanding of the coast and its people.",
     ],
+    relatedLinks: [
+      { href: "/tours/7-day-kenya-discovery", label: "Review the sample Mombasa and Maasai Mara route" },
+      { href: "/tours/5-day-mombasa-and-diani-escape", label: "Explore a sample coastal itinerary" },
+      { href: "/blog/10-places-to-visit-on-the-kenyan-coast", label: "Browse more Kenyan coast destinations" },
+      { href: "/contact", label: "Discuss a Kenya coast itinerary" },
+    ],
   },
   {
     id: "tanzania-serengeti-zanzibar",
@@ -174,6 +208,12 @@ export const blogPosts: BlogPost[] = [
       "Zanzibar adds a slower coastal rhythm. Stone Town is a living Swahili neighbourhood, while the island's beaches and marine activities vary by coast, tide and season. Dress respectfully in town and ask before photographing residents.",
       "Before combining the two, confirm the exact safari area, flight connections, luggage limits, accommodation and island transfers. A route that looks short on a map can still take most of a travel day.",
       "A good plan leaves space for both: unhurried game drives on the mainland and time to explore the island without rushing from one excursion to the next.",
+    ],
+    relatedLinks: [
+      { href: "/destinations/serengeti", label: "Explore Serengeti" },
+      { href: "/destinations/zanzibar", label: "Explore Zanzibar" },
+      { href: "/tours/5-day-serengeti-safari", label: "Review the sample Serengeti safari" },
+      { href: "/tours/4-day-zanzibar-island-escape", label: "Review the sample Zanzibar island escape" },
     ],
   },
   {
@@ -196,6 +236,12 @@ export const blogPosts: BlogPost[] = [
       "The driving distances between parks are significant. Ask for door-to-door transfer times and plan overnight stops so the journey does not leave too little time for the experiences themselves.",
       "Pack waterproof layers and sturdy walking shoes for Bwindi, and lighter clothes and sun protection for the lower, warmer park areas. Confirm the details of every permit, stay, meal and transfer in writing.",
     ],
+    relatedLinks: [
+      { href: "/destinations/bwindi", label: "Explore Bwindi" },
+      { href: "/destinations/queen-elizabeth", label: "Explore Queen Elizabeth National Park" },
+      { href: "/tours/4-day-bwindi-gorilla-trek", label: "Review the sample Bwindi gorilla trek" },
+      { href: "/tours/4-day-queen-elizabeth-safari", label: "Review the sample Queen Elizabeth safari" },
+    ],
   },
   {
     id: "rwanda-volcanoes-akagera",
@@ -216,6 +262,264 @@ export const blogPosts: BlogPost[] = [
       "Akagera provides a different pace, with game drives across lowland habitats and lake country. Sightings depend on wildlife and conditions; allow time for the landscape rather than expecting a guaranteed checklist.",
       "Although Rwanda is compact, road journeys still take time. Plan transfers between Kigali, the northwest and Akagera with realistic breaks, and confirm current accommodation and entry arrangements.",
       "Combining the two parks gives a rewarding contrast between rainforest and savannah. A few extra nights make it easier to enjoy each place without turning the trip into a sequence of long drives.",
+    ],
+    relatedLinks: [
+      { href: "/destinations/volcanoes-national-park", label: "Explore Volcanoes National Park" },
+      { href: "/destinations/akagera", label: "Explore Akagera National Park" },
+      { href: "/tours/4-day-rwanda-gorilla-trek", label: "Review the sample Rwanda gorilla trek" },
+      { href: "/tours/3-day-akagera-safari", label: "Review the sample Akagera safari" },
+    ],
+  },
+  {
+    id: "kenya-safari-cost-factors",
+    title: "How Much Does a Kenya Safari Cost? What Shapes Your Budget",
+    slug: "kenya-safari-cost-factors",
+    excerpt:
+      "Understand the main factors that shape a Kenya safari quote, from travel dates and accommodation to transport, park fees and optional activities.",
+    category: "Safari Planning",
+    image: "/amboseli-elephants-kilimanjaro.jpg",
+    imageAlt: "Elephants in Amboseli with Mount Kilimanjaro behind them",
+    readTime: "7 min read",
+    date: "December 2, 2026",
+    author: "Safariman Expeditions",
+    content: [
+      "There is no single standard price for a Kenya safari. The total depends on your dates, number of travelers and nights, accommodation, route, transport, park and conservation fees, and activities. Ask for a dated, itemized quotation based on the actual itinerary; use online examples only as planning references, not as a guaranteed current rate.",
+    ],
+    sections: [
+      {
+        heading: "The main factors that change a safari budget",
+        paragraphs: [
+          "Travel season and exact dates affect accommodation and transport availability, and therefore the options that can be quoted. The number of travelers and nights also matters: a short trip and a longer route across several parks have different cost structures. Request a quote for your real dates and group size rather than relying on a generic per-person figure.",
+          "Accommodation category, room configuration and meal plan can change the total substantially. Ask for the property name, location, room basis and included meals. A suggested lodge in a sample itinerary is not a confirmed reservation, and availability should be checked for your dates.",
+          "Transport is another major part of the plan. Road transfers and light-aircraft connections differ in price, travel time, luggage limits and schedules. Park and conservation fees, guide or vehicle arrangements, and optional activities such as a balloon flight may be additional or handled differently by each itinerary.",
+        ],
+      },
+      {
+        heading: "What to check in a safari quotation",
+        paragraphs: [
+          "Compare quotations on the same basis. Check the travel dates, number of people, accommodation, meal plan, transfers, park fees, activities, taxes where applicable, and what is specifically excluded. Confirm whether international flights, domestic flights, airport transfers, tips, drinks, insurance and personal expenses are included or not included.",
+          "Ask how long transfers take and whether the listed activities are realistic on travel days. A lower headline price may describe a different room, route, transport mode or set of inclusions. Request clarification in writing before making a decision, and confirm payment timing, cancellation conditions and availability with the operator.",
+          "Safariman's published tour itineraries are planning examples, not automatic live offers. The flying-safari page includes illustrative estimates for specific sample routes; those figures are not a general Kenya safari price and must be reconfirmed for the requested dates and arrangements.",
+        ],
+      },
+      {
+        heading: "Prepare details for a current quote",
+        paragraphs: [
+          "Before enquiring, note your preferred travel dates or date range, number of travelers, approximate trip length, destinations of interest, accommodation preferences and any mobility or activity considerations. If you are considering a fly-in route, ask about luggage allowances and flight schedules. This helps the team compare options without implying that any price or availability is guaranteed.",
+          "A useful budget is one that reflects the trip you actually want to take. Explore the sample itineraries and suggested stays, then ask for a quotation with the inclusions, exclusions and terms made clear.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { href: "/tours", label: "Browse sample Kenya and East Africa tour itineraries" },
+      { href: "/accommodation", label: "Review suggested accommodation options" },
+      { href: "/flights", label: "See flying-safari examples and illustrative estimates" },
+      { href: "/contact", label: "Request a quote for your travel dates" },
+    ],
+  },
+  {
+    id: "check-before-confirming-kenya-safari",
+    title: "What to Check Before Confirming a Kenya Safari",
+    slug: "what-to-check-before-confirming-a-kenya-safari",
+    excerpt:
+      "Use this practical checklist to review a Kenya safari proposal, including its route, accommodation, transport, inclusions and booking terms.",
+    category: "Safari Planning",
+    image: "/maasai-mara-acacia.jpg",
+    imageAlt: "Acacia tree on the savannah in Kenya's Maasai Mara",
+    readTime: "7 min read",
+    date: "December 2, 2026",
+    author: "Safariman Expeditions",
+    content: [
+      "Before confirming a Kenya safari, make sure the written proposal explains what will happen on each day and what the quoted amount covers. Check the dates, route, named accommodation, transport, meals, park fees, optional activities, exclusions, payment schedule and cancellation terms. Ask the operator to resolve anything unclear before paying.",
+    ],
+    sections: [
+      {
+        heading: "Check that the itinerary is practical",
+        paragraphs: [
+          "Read the route day by day. Ask for realistic door-to-door transfer times, including road conditions, airport procedures and the final leg to the accommodation. A route that combines distant areas may require more travel time than a map suggests. Confirm what activities, if any, are actually planned on transfer days.",
+          "Make sure the trip length suits your priorities. For a wildlife-focused visit, ask how many nights are spent in or near each park and how game drives are arranged. Sightings and natural events are never guaranteed, so the itinerary should still feel worthwhile without a particular animal encounter.",
+          "The existing Maasai Mara and Kenya wildlife sample itineraries can help you compare possible trip shapes. They are starting points for discussion, not proof that a particular departure, vehicle or activity is already confirmed.",
+        ],
+      },
+      {
+        heading: "Get accommodation and transport details in writing",
+        paragraphs: [
+          "Ask for the property name and location, room category, occupancy, meal plan and whether park access is included. Check the difference between staying inside a protected area, in a conservancy or outside the gate, because location can affect logistics and the experience. Confirm which accommodation is reserved and which is only suggested.",
+          "For road travel, clarify vehicle type, whether transfers or game drives are shared or private, and who provides each leg. For flights, ask for the airline or service details, luggage rules, departure points and transfer connections. Do not assume international or domestic air tickets are included unless the quotation says so.",
+        ],
+      },
+      {
+        heading: "Review inclusions, exclusions and booking terms",
+        paragraphs: [
+          "Request a clear breakdown of park and conservation fees, meals, transfers, guide services and planned activities. Check what is excluded, such as optional excursions, drinks, tips, insurance, personal purchases or flights. If a cost is described as an estimate, ask when and how it will be confirmed.",
+          "Before paying, read the payment schedule, cancellation and amendment terms, refund conditions, currency and payment method. Confirm the named supplier for accommodation or activities where relevant, and keep the final itinerary and receipts. These are general comparison points, not statements of Safariman's specific payment or cancellation policy; those terms must be provided with the actual quotation.",
+        ],
+      },
+      {
+        heading: "Questions to send with your enquiry",
+        paragraphs: [
+          "Share your travel dates, group size, preferred pace, accommodation expectations and the experiences that matter most. Ask what is confirmed, what remains subject to availability, and what the next steps are. If your dates are flexible, mention that so the operator can explain any suitable alternatives.",
+          "A transparent proposal should make it possible to understand what you are considering and what still needs confirmation. If you would like to compare a sample with your own plans, contact Safariman with your questions before treating the sample itinerary as a booking.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { href: "/tours/3-day-maasai-mara-safari", label: "Review the sample Maasai Mara safari itinerary" },
+      { href: "/tours/5-day-kenya-wildlife-escape", label: "Compare a sample Kenya wildlife itinerary" },
+      { href: "/destinations/maasai-mara", label: "Explore Maasai Mara destination information" },
+      { href: "/contact", label: "Discuss a proposed itinerary with Safariman" },
+    ],
+  },
+  {
+    id: "plan-multi-country-east-africa-safari",
+    title: "How to Plan a Multi-Country East African Safari",
+    slug: "plan-multi-country-east-african-safari",
+    excerpt:
+      "Plan a realistic East Africa journey by choosing a clear trip focus, allowing for border and transfer time, and confirming every route and permit.",
+    category: "East Africa Planning",
+    image: "/serengeti-sunrise.jpg",
+    imageAlt: "Sunrise over the Serengeti National Park in Tanzania",
+    readTime: "8 min read",
+    date: "December 2, 2026",
+    author: "Safariman Expeditions",
+    content: [
+      "A multi-country East African safari works best when the route has a clear purpose and enough time for travel between experiences. Start with the countries and activities that matter most, then check actual flight or road connections, entry requirements, permits, accommodation and transfer days before deciding how many stops to include.",
+    ],
+    sections: [
+      {
+        heading: "Choose the experience before adding countries",
+        paragraphs: [
+          "Decide whether wildlife viewing, gorilla trekking, coast time or a mix of experiences is the priority. Safariman's website presents sample journeys across Kenya, Tanzania, Uganda and Rwanda, including Serengeti and Zanzibar, Bwindi and Queen Elizabeth, and Volcanoes National Park and Akagera. A route should be built around the time you have rather than adding destinations simply to increase the country count.",
+          "Compare the destinations by the experience they offer. The Maasai Mara and Serengeti are large wildlife landscapes; Bwindi and Volcanoes are associated with gorilla trekking that requires a suitable permit; Zanzibar adds an island and coastal setting. These are not interchangeable stops, and the trip needs to allow enough time for each.",
+        ],
+      },
+      {
+        heading: "Plan connections and border transitions realistically",
+        paragraphs: [
+          "A short distance on a map does not guarantee a quick transfer. Check whether a leg is by road or air, which airport or border crossing is used, how transfers connect and whether an overnight stop is needed. Flight schedules can change and may not operate every day. Ask for door-to-door travel times and avoid planning a major activity immediately after a long transfer.",
+          "Confirm passport, visa and entry requirements using the relevant official government sources for your nationality and travel dates. Rules can change. If a route includes gorilla trekking, check current permit availability, park conditions and operator instructions before fixing non-refundable travel around a specific date.",
+          "For light aircraft, verify current baggage weight and size limits and whether soft-sided luggage is required. Confirm whether domestic or regional flights are included in the proposed price or need to be arranged separately.",
+        ],
+      },
+      {
+        heading: "Keep the itinerary manageable",
+        paragraphs: [
+          "Every additional stop adds packing, transfers and coordination. Choose fewer places with enough nights to experience them rather than spending most of the holiday in transit. Include buffer time where missed connections, weather or road conditions could affect the plan, and ask what alternatives exist if a connection changes.",
+          "Safariman's published flying-safari routes and country-specific itineraries are planning examples. Their accommodation, route, prices, permits and availability must be confirmed for actual dates. Check the inclusions and exclusions before comparing one itinerary with another.",
+        ],
+      },
+      {
+        heading: "Prepare a useful planning enquiry",
+        paragraphs: [
+          "Share your arrival and departure dates, countries of interest, group size, preferred pace, accommodation expectations and must-do experiences. Explain what you would be willing to leave out if the journey becomes too rushed. This gives a travel planner a practical starting point for discussing route options and open questions.",
+          "The best multi-country plan is not necessarily the one with the most stops. It is the one with realistic connections, confirmed arrangements and time to enjoy the places on the route.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { href: "/flights", label: "Explore sample East African flying safaris" },
+      { href: "/tours/5-day-serengeti-safari", label: "See the sample Serengeti safari" },
+      { href: "/tours/4-day-bwindi-gorilla-trek", label: "See the sample Bwindi gorilla trek" },
+      { href: "/tours/4-day-rwanda-gorilla-trek", label: "See the sample Rwanda gorilla trek" },
+      { href: "/destinations", label: "Compare destinations across the region" },
+    ],
+  },
+  {
+    id: "maasai-mara-vs-amboseli",
+    title: "Maasai Mara vs Amboseli: Which Kenya Safari Fits Your Trip?",
+    slug: "maasai-mara-vs-amboseli-safari",
+    excerpt:
+      "Compare the Mara's open plains and broad wildlife landscape with Amboseli's elephant habitats and Kilimanjaro views when conditions allow.",
+    category: "Kenya Destinations",
+    image: "/amboseli-elephants-kilimanjaro.jpg",
+    imageAlt: "Elephants in Amboseli with Mount Kilimanjaro behind them",
+    readTime: "7 min read",
+    date: "December 2, 2026",
+    author: "Safariman Expeditions",
+    content: [
+      "Neither the Maasai Mara nor Amboseli is the right choice for every traveler. The Mara is known for open grassland and varied big-game viewing across a large ecosystem; Amboseli is noted for elephant herds, wetlands and views of Kilimanjaro when visibility is clear. Choose based on your interests, available nights, route and travel dates—not on a promise of a particular sighting.",
+    ],
+    sections: [
+      {
+        heading: "What the Maasai Mara offers",
+        paragraphs: [
+          "The Maasai Mara is a broad savannah ecosystem where the landscape, light and wildlife movement shape each game drive. It may suit travelers who want time in a large wildlife area and are interested in the seasonal movement of wildebeest and other animals. The Great Migration follows rainfall and grazing; herd locations and river crossings vary and cannot be guaranteed.",
+          "Safariman's sample three-day Mara itinerary is a possible starting point. Review the proposed arrival and departure transfers, number of nights, accommodation location and actual time available for game drives before deciding whether the duration fits your expectations.",
+        ],
+      },
+      {
+        heading: "What Amboseli offers",
+        paragraphs: [
+          "Amboseli combines open areas, wetlands and woodland, with elephants a defining part of its appeal. On clear days, Mount Kilimanjaro provides a dramatic backdrop, but visibility depends on weather. It can suit travelers who value elephant viewing and a distinctive mountain landscape.",
+          "The sample Amboseli itinerary offers a different trip shape from the Mara example. Compare its transfer time and nights in the park with your arrival and departure plans; a scenic destination still needs enough time on the ground to feel worthwhile.",
+        ],
+      },
+      {
+        heading: "How to decide—or include both",
+        paragraphs: [
+          "Think about the wildlife and scenery you most want to experience, how many nights you can spare, and whether your route begins in Nairobi or elsewhere. Check seasonal conditions for your travel dates, but avoid treating a season as a guarantee of migration activity, clear mountain views or animal sightings.",
+          "Visiting both parks may be possible on a longer Kenya itinerary, but the route, transport and overnight stops need to be confirmed. Ask for realistic travel times and whether the connection is by road or air. If your available time is short, choosing one area can leave more time for the safari itself rather than transfers.",
+          "Use destination pages and sample tours to compare the details, then ask for an itinerary that reflects your dates and pace. Published samples are not confirmed bookings until accommodation, transport and other arrangements are checked.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { href: "/destinations/maasai-mara", label: "Explore Maasai Mara" },
+      { href: "/destinations/amboseli", label: "Explore Amboseli" },
+      { href: "/tours/3-day-maasai-mara-safari", label: "Review the sample Maasai Mara safari" },
+      { href: "/tours/3-day-amboseli-adventure", label: "Review the sample Amboseli itinerary" },
+    ],
+  },
+  {
+    id: "kenya-safari-coast-holiday",
+    title: "Planning a Kenya Safari and Coast Holiday",
+    slug: "planning-kenya-safari-and-coast-holiday",
+    excerpt:
+      "Combine wildlife and the Indian Ocean coast with realistic transfer time, a manageable route and confirmed accommodation and transport.",
+    category: "Kenya Itinerary Planning",
+    image: "/diani-beach.jpg",
+    imageAlt: "Beach along Kenya's Diani coast",
+    readTime: "7 min read",
+    date: "December 2, 2026",
+    author: "Safariman Expeditions",
+    content: [
+      "A Kenya safari and coast holiday can combine wildlife-focused days with time by the Indian Ocean, but the transition between regions needs careful planning. Choose the safari and coast areas first, then confirm the transport, travel time, accommodation and number of nights for each. Do not assume a sample route includes flights or transfers unless its quotation says so.",
+    ],
+    sections: [
+      {
+        heading: "Choose the safari and coast combination",
+        paragraphs: [
+          "Start with what matters most: time in a wildlife area, heritage and city experiences, or a slower beach stay. Safariman's Kenya examples include a Maasai Mara safari, Amboseli and Nairobi wildlife itinerary, Mombasa heritage and coast ideas, and Diani stays. These samples represent different route choices rather than one interchangeable package.",
+          "The Maasai Mara and Amboseli are inland safari areas; the coast has its own travel connections and pace. Mombasa and Diani are not the same base, and activities, transfers and accommodation should be selected for the exact route. Allow enough nights at each stop to avoid turning the holiday into repeated packing and long transfers.",
+        ],
+      },
+      {
+        heading: "Build transfer time into the plan",
+        paragraphs: [
+          "Compare road and air options for each leg, including departure points, connections, luggage restrictions and the time needed to reach the accommodation. A flight can reduce some travel time but still requires airport transfers and schedule coordination. Road journeys depend on route and conditions, so ask for realistic door-to-door estimates.",
+          "Consider placing a buffer around long transfers and international flights. Avoid assuming that a full safari activity or beach excursion will be possible on arrival or departure days. If traveling with children, older travelers or anyone who needs a slower pace, share that when discussing the itinerary.",
+        ],
+      },
+      {
+        heading: "Confirm the details before booking",
+        paragraphs: [
+          "Check the named accommodation, room type, meal plan, park fees, transfers and activities for each part of the trip. Ask which items are only suggestions and which are confirmed. Boat trips and water activities depend on sea, tide and weather conditions; wildlife encounters are never guaranteed.",
+          "Safariman's published Kenya Discovery and Mombasa/Diani itineraries are samples for planning. Their transfer arrangements, travel dates, accommodation and inclusions must be confirmed for your proposed trip. Request an itemized quotation and review what is excluded before making payment.",
+        ],
+      },
+      {
+        heading: "A useful next step",
+        paragraphs: [
+          "When enquiring, share your dates, arrival and departure airports, group size, preferred safari destination, coast preference and approximate trip length. Mention whether you prefer fewer transfers, more wildlife time or extra days to rest. A clear brief makes it easier to discuss a realistic combination without overpromising what is available.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { href: "/tours/7-day-kenya-discovery", label: "Review the sample Mombasa and Maasai Mara route" },
+      { href: "/tours/5-day-mombasa-and-diani-escape", label: "Explore the sample Mombasa and Diani coastal itinerary" },
+      { href: "/destinations", label: "Compare Kenya destinations" },
+      { href: "/blog/10-places-to-visit-on-the-kenyan-coast", label: "Read the Kenyan coast destination guide" },
+      { href: "/contact", label: "Discuss your preferred dates and route" },
     ],
   },
 ];

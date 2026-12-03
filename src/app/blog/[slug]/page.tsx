@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Container from "@/components/ui/container";
@@ -86,6 +87,26 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 {post.content.map((paragraph) => (
                   <p key={paragraph} className="mb-7 break-inside-avoid">{paragraph}</p>
                 ))}
+                {post.sections?.map((section) => (
+                  <section key={section.heading} className="mb-10">
+                    <h2 className="mb-4 font-serif text-3xl text-[#1b221e]">{section.heading}</h2>
+                    {section.paragraphs.map((paragraph) => (
+                      <p key={paragraph} className="mb-6 break-inside-avoid">{paragraph}</p>
+                    ))}
+                  </section>
+                ))}
+                {post.relatedLinks?.length ? (
+                  <nav aria-label="Related Safariman travel pages" className="mt-10 rounded-2xl border border-[#e8dfd2] bg-[#fffdf9] p-6">
+                    <h2 className="font-serif text-2xl text-[#1b221e]">Explore related Safariman pages</h2>
+                    <ul className="mt-3 list-inside list-disc space-y-2">
+                      {post.relatedLinks.map((link) => (
+                        <li key={link.href}>
+                          <Link href={link.href} className="font-medium text-[#173c36] underline underline-offset-4">{link.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </nav>
+                ) : null}
               </div>
             </div>
           </Container>
